@@ -31,7 +31,7 @@ function generateBarcodes() {
         format: "CODE128",
         lineColor: "#000",
         background: "#fff",
-        width: 12,
+        width: 6,
         height: 100,
         displayValue: true
       });
@@ -48,4 +48,5 @@ function generateBarcodes() {
       link.href = canvas.toDataURL("image/png");
       link.click();
     };
+
   }
